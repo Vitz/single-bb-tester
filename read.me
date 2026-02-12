@@ -1,0 +1,26 @@
+.env
+
+# Plik .env
+BBB_URL=https://spotkania.rap.pzpw.pl/bigbluebutton/
+BBB_SECRET=...
+BOT_COUNT=1
+DURATION=60
+
+# Plik terraform.tfvars
+# Dane serwera BigBlueButton
+bbb_url    = "https://spotkania.rap.pzpw.pl/bigbluebutton/"
+bbb_secret = "..."
+
+# Dane dostępowe AWS
+aws_access_key = "..."
+aws_secret_key = "..."
+
+# Parametry testu obciążeniowego
+instance_count    = 25   # Łączna liczba maszyn na AWS
+bots_per_instance = 20   # Liczba botów na każdej maszynie
+instance_type = "c7a.2xlarge"
+
+video_url  = "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+
+
+

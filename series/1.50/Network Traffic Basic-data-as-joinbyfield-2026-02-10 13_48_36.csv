@@ -1,0 +1,22 @@
+"Time","Rx docker0","Rx eno1","Rx eno2","Rx enp175s0f0","Rx enp175s0f1","Rx enp1s0f0","Rx enp1s0f1","Rx enp1s0f2","Rx enp1s0f3","Rx lo","Tx docker0 ","Tx eno1 ","Tx eno2 ","Tx enp175s0f0 ","Tx enp175s0f1 ","Tx enp1s0f0 ","Tx enp1s0f1 ","Tx enp1s0f2 ","Tx enp1s0f3 ","Tx lo "
+2026-02-10 13:32:00,0 b/s,202 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.69 Mb/s,0 b/s,395 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.69 Mb/s
+2026-02-10 13:32:30,0 b/s,195 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.68 Mb/s,0 b/s,391 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.68 Mb/s
+2026-02-10 13:33:00,0 b/s,207 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.71 Mb/s,0 b/s,404 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.71 Mb/s
+2026-02-10 13:33:30,0 b/s,209 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.72 Mb/s,0 b/s,404 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.72 Mb/s
+2026-02-10 13:34:00,0 b/s,224 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.74 Mb/s,0 b/s,421 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.74 Mb/s
+2026-02-10 13:34:30,0 b/s,228 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.75 Mb/s,0 b/s,425 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.75 Mb/s
+2026-02-10 13:35:00,0 b/s,225 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.97 Mb/s,0 b/s,656 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,1.97 Mb/s
+2026-02-10 13:35:30,0 b/s,448 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,7.40 Mb/s,0 b/s,4.64 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,7.40 Mb/s
+2026-02-10 13:36:00,0 b/s,962 kb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,18.0 Mb/s,0 b/s,12.8 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,18.0 Mb/s
+2026-02-10 13:36:30,0 b/s,1.76 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,36.0 Mb/s,0 b/s,22.9 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,36.0 Mb/s
+2026-02-10 13:37:00,0 b/s,2.66 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,52.6 Mb/s,0 b/s,31.4 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,52.6 Mb/s
+2026-02-10 13:37:30,0 b/s,3.19 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,51.7 Mb/s,0 b/s,33.3 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,51.7 Mb/s
+2026-02-10 13:38:00,0 b/s,3.19 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,41.1 Mb/s,0 b/s,27.4 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,41.1 Mb/s
+2026-02-10 13:38:30,0 b/s,2.94 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,23.7 Mb/s,0 b/s,20.6 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,23.7 Mb/s
+2026-02-10 13:39:00,0 b/s,2.61 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,13.8 Mb/s,0 b/s,15.4 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,13.8 Mb/s
+2026-02-10 13:39:30,0 b/s,2.52 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.7 Mb/s,0 b/s,13.5 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.7 Mb/s
+2026-02-10 13:40:00,0 b/s,2.47 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.6 Mb/s,0 b/s,13.5 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.6 Mb/s
+2026-02-10 13:40:30,0 b/s,2.49 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.7 Mb/s,0 b/s,13.4 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.7 Mb/s
+2026-02-10 13:41:00,0 b/s,2.49 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.6 Mb/s,0 b/s,13.4 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,11.6 Mb/s
+2026-02-10 13:41:30,0 b/s,2.53 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,14.0 Mb/s,0 b/s,13.2 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,14.0 Mb/s
+2026-02-10 13:42:00,0 b/s,2.49 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,14.7 Mb/s,0 b/s,13.1 Mb/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,0 b/s,14.7 Mb/s
