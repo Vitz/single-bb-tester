@@ -15,10 +15,10 @@ def end_meeting(meeting_id, moderator_password):
     checksum = hashlib.sha1((method + params + BBB_SECRET).encode('utf-8')).hexdigest()
     url = f"{base_url}/{method}?{params}&checksum={checksum}"
 
-    print(f"💀 Zamykanie spotkania '{meeting_id}'...")
+    print(f"Close ports '{meeting_id}'...")
     response = requests.get(url)
     print(response.text)
 
 if __name__ == "__main__":
-    # Pamiętaj: hasło musi być MODERATORA (mp), a nie uczestnika (ap)
+    # Remember: the password must be for the MODERATOR (mp), not for a participant (ap)
     end_meeting("test-docker", "mp")

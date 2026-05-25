@@ -113,7 +113,7 @@ resource "aws_spot_instance_request" "bot_cluster" {
               nohup bash /home/ubuntu/monitor.sh &
               nohup python3 -m http.server 8080 --directory /home/ubuntu &
 
-              # 5. Uruchomienie bota [cite: 8, 9]
+              # 5. Uruchomienie bota
               docker run -d \
                 --restart always \
                 --network host \
@@ -127,8 +127,7 @@ resource "aws_spot_instance_request" "bot_cluster" {
               EOF
 }
 
-# --- Fragment main.tf: WYGODNE LINKI ---
 output "monitoring_links" {
-  description = "Linki do dashboardów monitorujących"
+  description = "Links to monitoring dashboards"
   value       = [for ip in aws_spot_instance_request.bot_cluster[*].public_ip : "http://${ip}:8080"]
 }

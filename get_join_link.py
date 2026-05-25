@@ -4,7 +4,6 @@ import sys
 from urllib.parse import urlencode
 from dotenv import load_dotenv
 
-# 1. Ładowanie konfiguracji
 load_dotenv()
 BBB_URL = (os.getenv("BBB_URL") or "").strip()
 BBB_SECRET = (os.getenv("BBB_SECRET") or "").strip()
