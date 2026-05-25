@@ -18,14 +18,13 @@ variable "bots_per_instance" {
 }
 
 
-
 variable "bbb_url" { type = string }
 variable "bbb_secret" { type = string }
 variable "video_url"      { type = string }
 
 variable "docker_image" {
   type    = string
-  default = "knsz/bbb-bot:latest" # Twój obraz z Docker Hub
+  default = "knsz/bbb-bot:latest" # Obraz z Docker Hub - można budować samodzielnie, źródła też dodaje
 }
 
 # --- SECURITY GROUP (Firewall) ---
